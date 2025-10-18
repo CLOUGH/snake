@@ -1,0 +1,81 @@
+# Visual Studio files
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.vcxproj.filters
+
+# Build directories and artifacts
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Build output files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.manifest
+*.tlog
+*.log
+*.lastbuildstate
+*.CppClean.log
+
+# Visual Studio intermediate files
+*.idb
+*.pdb
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd
+*.meta
+*.dep
+*.iobj
+*.ipdb
+
+# Game data files (scores, saves, etc.)
+*.dat
+Score.dat
+
+# Temporary files
+*.tmp
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.vs/
+*.code-workspace
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# Empty files (often created accidentally)
+secondThread.cpp
